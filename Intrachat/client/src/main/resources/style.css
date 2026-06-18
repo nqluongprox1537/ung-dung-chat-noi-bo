@@ -1,0 +1,26 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #eef2f7, #ffffff);
+}
+.title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+.top-bar {
+    -fx-background-color: #eef2f7;
+    -fx-border-color: #d7dde8;
+    -fx-border-width: 0 0 1 0;
+}
+.room-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.button {
+    -fx-cursor: hand;
+}
+.list-view, .table-view, .text-field, .password-field {
+    -fx-background-radius: 6;
+}

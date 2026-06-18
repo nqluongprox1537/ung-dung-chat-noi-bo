@@ -1,0 +1,13 @@
+com\intrachat\client\ui\MainView.class
+com\intrachat\client\net\ServerPacketListener.class
+com\intrachat\client\ui\LoginView.class
+com\intrachat\client\model\ChatMessage.class
+com\intrachat\client\ui\AlertUtil.class
+com\intrachat\client\model\RoomItem.class
+com\intrachat\client\net\ClientConnection.class
+com\intrachat\client\ui\MainView$2.class
+com\intrachat\client\MainApp.class
+com\intrachat\client\net\PacketType.class
+com\intrachat\client\model\ClientUser.class
+com\intrachat\client\ui\MainView$1.class
+com\intrachat\client\ui\LoginView$1.class
